@@ -1,0 +1,182 @@
+/* --- Estilos Globales --- */
+body {
+    font-family: 'Arial', sans-serif; /* Puedes cambiar por 'Roboto' u otra si prefieres */
+    background-color: #f4f7f6; /* Un fondo gris azulado muy claro */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Contenedor Principal (layout de 2 columnas) */
+.main-container {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* --- Sección Izquierda: Productos --- */
+.products-section {
+    flex: 2; /* Ocupa más espacio */
+}
+
+.products-section h2 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* La cuadrícula (grid) de 3 columnas */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* Estilo de cada "tarjeta" de producto */
+.product-card {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-2px); /* Un pequeño efecto de hover */
+}
+
+.product-image {
+    width: auto;
+    max-height: 100px;
+    margin-bottom: 10px;
+}
+
+.product-name {
+    font-weight: bold;
+    color: #444;
+    margin: 5px 0;
+}
+
+.product-price {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Botón Añadir al Carrito (Ancho completo abajo) */
+.add-to-cart-btn {
+    width: 100%;
+    background-color: #4CAF50; /* Verde */
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* --- Columna Derecha: Orden y Cliente --- */
+.order-panel {
+    flex: 1; /* Ocupa menos espacio */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Estilo de tarjeta general para Resumen y Datos */
+.card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Resumen de la Orden: Items */
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.item-icon {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+/* Iconos de colores del resumen */
+.laptop-icon { background-color: #4CAF50; } /* Verde */
+.auriculares-icon { background-color: #2196F3; } /* Azul */
+
+.item-price {
+    font-weight: bold;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 15px 0;
+}
+
+/* Totales y Subtotales */
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.total-row.total-grande {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+/* Datos del Cliente: Inputs */
+.input-group {
+    margin-bottom: 12px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 4px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    box-sizing: border-box; /* Importante para el padding */
+}
+
+/* Botón Finalizar Venta */
+.finalize-sale-btn {
+    width: 100%;
+    background-color: #4CAF50; /* Verde */
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}

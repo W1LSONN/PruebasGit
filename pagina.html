@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Ventas - Punto de Venta</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<div class="main-container">
+
+    <section class="products-section">
+        <h2>Productos</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/150x100?text=Laptop" alt="Laptop" class="product-image">
+                <p class="product-name">Laptop</p>
+                <p class="product-price">$800.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/150x100?text=Teléfono" alt="Teléfono" class="product-image">
+                <p class="product-name">Teléfono</p>
+                <p class="product-price">$400.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/150x100?text=Auriculares" alt="Auriculares" class="product-image">
+                <p class="product-name">Auriculares</p>
+                <p class="product-price">$50.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/150x100?text=Reloj" alt="Reloj" class="product-image">
+                <p class="product-name">Reloj</p>
+                <p class="product-price">$150.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/150x100?text=Cámara" alt="Cámara" class="product-image">
+                <p class="product-name">Cámara</p>
+                <p class="product-price">$600.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/150x100?text=Mouse" alt="Mouse" class="product-image">
+                <p class="product-name">Mouse</p>
+                <p class="product-price">$25.00</p>
+            </div>
+
+        </div>
+        <button class="add-to-cart-btn">
+            <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+        </button>
+    </section>
+
+    <aside class="order-panel">
+        
+        <div class="order-summary card">
+            <h2>Resumen de la Orden</h2>
+            <div class="order-item">
+                <span class="item-icon laptop-icon"></span> Laptop x 1
+                <span class="item-price">$800.00</span>
+            </div>
+            <div class="order-item">
+                <span class="item-icon auriculares-icon"></span> Auriculares x 1
+                <span class="item-price">$50.00</span>
+            </div>
+            <hr>
+            <div class="total-row subtotal">
+                <span class="label">Subtotal:</span>
+                <span class="value">$850.00</span>
+            </div>
+            <div class="total-row iva">
+                <span class="label">IVA (12%):</span>
+                <span class="value">$102.00</span>
+            </div>
+            <div class="total-row total-grande">
+                <span class="label">Total:</span>
+                <span class="value">$952.00</span>
+            </div>
+        </div>
+
+        <div class="customer-data card">
+            <h2>Datos del Cliente</h2>
+            <div class="input-group">
+                <label for="cedula">Cédula / RUC:</label>
+                <input type="text" id="cedula" value="0923456789">
+            </div>
+            <div class="input-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" value="Juan">
+            </div>
+            <div class="input-group">
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" value="Pérez">
+            </div>
+            <div class="input-group">
+                <label for="direccion">Dirección:</label>
+                <input type="text" id="direccion" value="Quito, Ecuador">
+            </div>
+        </div>
+
+        <button class="finalize-sale-btn">Finalizar Venta</button>
+
+    </aside>
+
+</div>
+
+</body>
+</html>
